@@ -40,7 +40,7 @@ window.dataLayer.push({
       </section>
       <div className="mt-8 space-y-4">
         <Image
-          src="/gifs/Peek%202025-09-16%2003-30.gif"
+          src="/gifs/peek-2025-09-16-03-30.gif"
           alt="GTM Data Layer - Preview do Tag Assistant"
           width={1200}
           height={675}
@@ -48,7 +48,7 @@ window.dataLayer.push({
           className="w-full max-w-3xl rounded-md border border-neutral-200 dark:border-neutral-800"
         />
         <Image
-          src="/gifs/Peek%202025-09-16%2003-37.gif"
+          src="/gifs/peek-2025-09-16-03-37.gif"
           alt="GA4 DebugView recebendo evento de login"
           width={1200}
           height={675}

@@ -62,7 +62,7 @@ export default function DomPage() {
         <div className="overflow-hidden rounded-lg border border-neutral-800 bg-neutral-900 p-2">
           <div className="relative mx-auto max-w-4xl">
             <Image
-              src="/gifs/Peek%202025-09-16%2001-48.gif"
+              src="/gifs/peek-2025-09-16-01-48.gif"
               alt="Demonstração de cliques nos cards"
               width={1280}
               height={720}

@@ -19,7 +19,7 @@ export default function AssincronoApisPage({
         <DolarCotacao simularErro={Boolean(searchParams?.erro)} />
         <div className="mt-6">
           <Image
-            src="/gifs/Peek%202025-09-16%2003-06.gif"
+            src="/gifs/peek-2025-09-16-03-06.gif"
             alt="Demonstração de busca e envio para GA4"
             width={1200}
             height={675}

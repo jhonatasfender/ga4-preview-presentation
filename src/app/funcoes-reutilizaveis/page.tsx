@@ -42,7 +42,7 @@ export default function FuncoesReutilizaveisPage() {
       </section>
       <div className="mt-8">
         <Image
-          src="/gifs/Peek%202025-09-16%2002-26.gif"
+          src="/gifs/peek-2025-09-16-02-26.gif"
           alt="Demonstração de envio de eventos de preços para o GA4"
           width={1200}
           height={675}

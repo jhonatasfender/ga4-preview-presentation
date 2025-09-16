@@ -85,7 +85,7 @@ export default function StringsObjetosPage() {
       </section>
       <div className="mt-8">
         <Image
-          src="/gifs/Peek%202025-09-16%2002-15.gif"
+          src="/gifs/peek-2025-09-16-02-15.gif"
           alt="Demonstração do DebugView recebendo eventos order_summary"
           width={1200}
           height={675}
